@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: vergi-mevzuati-asistani
+    runtime: static
+    buildCommand: node test.mjs && node build.mjs
+    staticPublishPath: ./dist
