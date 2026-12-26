@@ -1,2 +1,3 @@
-# Vergi Mevzuatı Asistanı
-Mobil öncelikli VUK pilotu. Yalnızca seçili maddelerin kısmi açıklamalarını arar; tam mevzuat veya yapay zekâ servisi değildir. Kişisel/mahrem bilgi girmeyin. Render statik site: `node test.mjs && node build.mjs`, yayın dizini `dist`. Ücretli API kullanılmaz. iOS Safari ve Android Chrome üzerinden ana ekrana eklenebilir; cihaz testi bekliyor.
+# Vergi Mevzuatı Asistanı – 0.4
+
+VUK için 32 pilot açıklama kaydı, kesin madde arama, mükerrer madde ayrımı, bulunmayan kayıt uyarısı ve 8 soruluk test. Kaynak: https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm. Pilot özetler tam kanun metni değildir, tebliğler ve güncel özel durumlar ayrıca kontrol edilmelidir. Kişisel veya vergi mahremiyeti kapsamındaki bilgileri girmeyin. Henüz LLM yok. Render: node test.mjs && node build.mjs; yayın dizini dist.

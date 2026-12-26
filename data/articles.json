@@ -4,62 +4,351 @@
     "title": "Mükellef ve vergi sorumlusu",
     "summary": "Mükellef, vergi borcu kendisine düşen gerçek veya tüzel kişidir. Vergi sorumlusu ise verginin ödenmesi bakımından alacaklı vergi dairesine karşı muhatap olan kişidir.",
     "keywords": "mükellef sorumlusu özel sözleşme",
-    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm"
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
   },
   {
     "article": "9",
     "title": "Vergi ehliyeti",
     "summary": "Mükellefiyet ve vergi sorumluluğu için kanuni ehliyet şart değildir.",
     "keywords": "ehliyet küçük kısıtlı",
-    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm"
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
   },
   {
     "article": "10",
     "title": "Kanuni temsilcilerin ödevi",
     "summary": "Kanuni ödevlerin yerine getirilmemesi yüzünden mükellef veya sorumlunun varlığından alınamayan vergi ve bağlı alacaklar, maddede belirtilen koşullarla ödevini yerine getirmeyenlerden alınır. Madde ayrıca rücu ve tasfiyeye ilişkin hükümler içerir.",
     "keywords": "kanuni temsilci temsilcilik rücu tasfiye",
-    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm"
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
+  },
+  {
+    "article": "12",
+    "title": "Mirasçıların sorumluluğu",
+    "summary": "Mirası reddetmeyen kanuni ve atanmış mirasçılara ödevler geçer; ölenin vergi borcundan her mirasçı kendi miras payı oranında sorumludur.",
+    "keywords": "miras mirasçı ölüm tereke hisse",
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
+  },
+  {
+    "article": "13",
+    "title": "Mücbir sebepler",
+    "summary": "Vergi ödevini engelleyen ağır kaza, hastalık, tutukluluk, afet, zorunlu yokluk veya irade dışı belge kaybı gibi durumları düzenler.",
+    "keywords": "mücbir sebep afet deprem yangın hastalık tutukluluk",
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
+  },
+  {
+    "article": "14",
+    "title": "Kanuni ve idari süreler",
+    "summary": "Kanunda belirtilmeyen süreyi idare belirleyip bildirir; bu süre en az 15 gündür.",
+    "keywords": "kanuni idari süre asgari 15 gün",
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
+  },
+  {
+    "article": "15",
+    "title": "Mücbir sebeplerle gecikme",
+    "summary": "Mücbir sebep devam ederken sürelerin işlememesi ve tarh zamanaşımının uzaması düzenlenir. İlan, kapsam, kanıt ve özel yetki hükümleri ayrıca incelenmelidir.",
+    "keywords": "mücbir sebep durma gecikme ispat zamanaşımı",
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
+  },
+  {
+    "article": "16",
+    "title": "Ölüm halinde sürenin uzaması",
+    "summary": "Vergi kanunlarında özel hüküm yoksa mirasçılara geçen bildirim ve beyanname ödevlerine üç ay eklenir.",
+    "keywords": "ölüm mirasçı beyanname bildirim üç ay",
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
+  },
+  {
+    "article": "17",
+    "title": "Mühlet verme",
+    "summary": "Zor durum nedeniyle süre uzatılması; başvuru, kabul edilebilir mazeret ve tahsilin tehlikeye girmemesi şartlarına ve kanundaki üst sınırlara tabidir.",
+    "keywords": "zor durum mühlet mazeret ek süre",
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
+  },
+  {
+    "article": "18",
+    "title": "Sürelerin hesaplanması",
+    "summary": "Günle belirlenen sürede ilk gün sayılmaz. Son gün resmî tatilse süre izleyen ilk iş gününde sona erer. Hafta ve ayla belirlenen sürelerin ayrıca kuralları vardır.",
+    "keywords": "süre hesaplama tatil gün hafta ay son gün",
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
   },
   {
     "article": "19",
     "title": "Vergiyi doğuran olay",
     "summary": "Vergi alacağı, kanunun bağladığı olayın gerçekleşmesi veya hukuki durumun tamamlanmasıyla doğar.",
     "keywords": "doğuran olay alacak",
-    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm"
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
   },
   {
     "article": "20",
     "title": "Tarh",
     "summary": "Vergi dairesinin kanuni matrah ve oranlar üzerinden vergi alacağını hesaplayarak miktarını belirlemesidir.",
     "keywords": "tarh matrah hesaplama oran",
-    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm"
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
   },
   {
     "article": "21",
     "title": "Tebliğ",
     "summary": "Vergilendirmeye ilişkin hüküm ifade eden hususların yetkili makamlarca mükellefe veya ceza sorumlusuna yazılı bildirilmesidir.",
     "keywords": "tebliğ bildirim",
-    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm"
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
   },
   {
     "article": "22",
     "title": "Tahakkuk",
     "summary": "Tarh ve tebliğ edilen verginin ödenmesi gereken aşamaya gelmesidir.",
     "keywords": "tahakkuk ödenebilir",
-    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm"
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
   },
   {
     "article": "23",
     "title": "Tahsil",
     "summary": "Verginin kanuna uygun şekilde ödenmesidir.",
     "keywords": "tahsil ödeme",
-    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm"
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
   },
   {
     "article": "24",
     "title": "Tahakkuku tahsile bağlı vergiler",
     "summary": "Mahiyeti itibarıyla tahakkuku tahsile bağlı vergilerde tahsil işlemi tahakkuku da içerir.",
     "keywords": "tahakkuku tahsile bağlı",
-    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm"
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
+  },
+  {
+    "article": "25",
+    "title": "Tahakkuk fişi esası",
+    "summary": "Beyan üzerine alınan vergilerin tarh ve tahakkukunda tahakkuk fişi esastır; kanundaki farklı tebliğ yöntemleri saklıdır.",
+    "keywords": "beyanname tahakkuk fişi beyana dayanan tarh",
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
+  },
+  {
+    "article": "26",
+    "title": "Tahakkuk fişinin muhteviyatı",
+    "summary": "Fişin numarası, düzenleme tarihi, vergi türü, dönem, mükellef bilgileri, matrah, hesap, miktar ve başvuru yollarına ilişkin bilgileri düzenler.",
+    "keywords": "tahakkuk fişi içerik muhteviyat",
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
+  },
+  {
+    "article": "27",
+    "title": "Tahakkuk fişinin kesinliği",
+    "summary": "Beyannameyi veren kişinin tahakkuk fişini almaması tahakkuku engellemez.",
+    "keywords": "tahakkuk fişi almama kesinlik",
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
+  },
+  {
+    "article": "28",
+    "title": "Vergi beyannamesinin postayla veya elektronik ortamda gönderilmesi",
+    "summary": "Posta veya elektronik beyan halinde tahakkuk fişinin düzenlenmesini ve iletilmesini düzenler; elektronik iletim tebliğ yerine geçer.",
+    "keywords": "elektronik beyanname posta tahakkuk fişi e beyan",
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
+  },
+  {
+    "article": "mükerrer 28",
+    "title": "Beyanname verme ve ödeme sürelerinde yetki",
+    "summary": "GİB, beyanname verme ve ödeme son gününü kanuni süresinden başlayarak en çok bir ay ileriye belirlemeye yetkilidir.",
+    "keywords": "beyanname ödeme süre uzatma gib yetki",
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
+  },
+  {
+    "article": "29",
+    "title": "İkmalen vergi tarhı",
+    "summary": "Önceki tarhtan sonra belge, kayıt veya kanuni ölçülerle saptanabilen yeni matrah ya da fark için ek tarh yapılmasıdır; özel kanun hükümleri saklıdır.",
+    "keywords": "ikmalen tarh matrah farkı önceki tarh",
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
+  },
+  {
+    "article": "30",
+    "title": "Re'sen vergi tarhı",
+    "summary": "Matrahın tümü veya bir bölümünün defter, belge, kayıt veya kanuni ölçülerle saptanamaması halinde uygulanır. Kanun, re'sen tarh sebeplerini ve özel usulleri düzenler.",
+    "keywords": "resen re sen tarh takdir komisyonu matrah defter ibraz",
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
+  },
+  {
+    "article": "mükerrer 30",
+    "title": "Verginin idarece tarhı",
+    "summary": "İkmalen ve re'sen tarh dışındaki belirli durumlarda, süresinde başvuru veya ödev yerine getirilmemesi nedeniyle tarh edilemeyen verginin kanunen belirli matrah üzerinden tarhıdır.",
+    "keywords": "idarece tarh yoklama fişi başvuru",
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
+  },
+  {
+    "article": "113",
+    "title": "Zamanaşımı",
+    "summary": "Sürenin geçmesiyle vergi alacağının ortadan kalkmasını ifade eder; mükellefin talebi olmasa da hüküm doğurur.",
+    "keywords": "zamanaşımı tarh süre",
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
+  },
+  {
+    "article": "114",
+    "title": "Zamanaşımı süreleri",
+    "summary": "Genel kural, alacağın doğduğu yılı izleyen yıl başından itibaren beş yıl içinde hem tarh hem tebliğdir. Durma ve özel başlangıç halleri ayrıca düzenlenmiştir.",
+    "keywords": "tarh zamanaşımı beş yıl takdir komisyonu durma",
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
+  },
+  {
+    "article": "115",
+    "title": "Verginin terkini",
+    "summary": "Kanunda sayılan afetler nedeniyle belirli varlık veya ürün kaybı halinde, ilgili vergi ve cezaların zararla orantılı kısmen ya da tamamen terkini düzenlenir.",
+    "keywords": "terkin afet zarar varlık mahsul",
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
+  },
+  {
+    "article": "116",
+    "title": "Vergi hatası",
+    "summary": "Hesap veya vergilendirme yanlışlığından dolayı haksız fazla ya da eksik vergi istenmesi veya alınmasıdır.",
+    "keywords": "vergi hatası düzeltme",
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
+  },
+  {
+    "article": "117",
+    "title": "Hesap hataları",
+    "summary": "Matrah yanlışlığı, vergi tutarındaki yanlışlık ve aynı matrah ve dönem için mükerrer vergileme bu gruptadır.",
+    "keywords": "hesap hatası matrah vergi miktarı mükerrer vergi",
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
+  },
+  {
+    "article": "118",
+    "title": "Vergilendirme hataları",
+    "summary": "Yanlış kişi, mükellefiyet, konu veya vergilendirme ve muafiyet dönemine ilişkin açık hataları düzenler.",
+    "keywords": "vergilendirme hatası şahıs mükellefiyet mevzu dönem muafiyet",
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
+  },
+  {
+    "article": "119",
+    "title": "Hataların meydana çıkarılması",
+    "summary": "Vergi hatası memurun tespiti, üst makam incelemesi, teftiş, vergi incelemesi veya mükellef başvurusu ile ortaya çıkabilir.",
+    "keywords": "hata tespit başvuru teftiş",
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
+  },
+  {
+    "article": "120",
+    "title": "Düzeltme yetkisi ve reddiyat",
+    "summary": "Vergi hatalarının düzeltme fişiyle giderilmesi ve fazla tahsilatın iadesi ile ilgili yetki, bildirim ve başvuru esaslarını düzenler. Yetki devri ve özel uygulamalar saklıdır.",
+    "keywords": "düzeltme reddiyat iade terkin düzeltme fişi",
+    "source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm",
+    "law": "VUK",
+    "lawNumber": 213,
+    "kind": "summary",
+    "reviewedOn": "2026-12-26"
   }
 ]
