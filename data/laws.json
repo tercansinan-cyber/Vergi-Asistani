@@ -1,0 +1,32 @@
+[
+  {
+    "law": "VUK",
+    "number": 213,
+    "name": "Vergi Usul Kanunu",
+    "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.htm"
+  },
+  {
+    "law": "GVK",
+    "number": 193,
+    "name": "Gelir Vergisi Kanunu",
+    "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=193&MevzuatTertip=4&MevzuatTur=1"
+  },
+  {
+    "law": "KVK",
+    "number": 5520,
+    "name": "Kurumlar Vergisi Kanunu",
+    "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5520.htm"
+  },
+  {
+    "law": "KDVK",
+    "number": 3065,
+    "name": "Katma Değer Vergisi Kanunu",
+    "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3065.htm"
+  },
+  {
+    "law": "6183",
+    "number": 6183,
+    "name": "Amme Alacaklarının Tahsil Usulü Hakkında Kanun",
+    "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.3.6183.htm"
+  }
+]
