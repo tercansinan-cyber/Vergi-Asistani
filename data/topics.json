@@ -1,0 +1,127 @@
+[
+  {
+    "law": "VUK",
+    "question": "Mükellef ile vergi sorumlusu arasındaki fark nedir?",
+    "aliases": [
+      "mükellef ve vergi sorumlusu arasındaki fark",
+      "mükellef ile vergi sorumlusu arasındaki fark",
+      "mükellef vergi sorumlusu farkı"
+    ],
+    "refs": [
+      "8"
+    ],
+    "note": "Mükellef borcun asıl yükümlüsüdür; sorumlu ise ödeme yönünden vergi dairesinin muhatabıdır. Özel sözleşmeler kanuni statüyü kural olarak vergi dairesine karşı değiştirmez."
+  },
+  {
+    "law": "VUK",
+    "question": "Tarh, tebliğ, tahakkuk ve tahsil arasındaki fark nedir?",
+    "aliases": [
+      "tarh tebliğ tahakkuk tahsil farkı",
+      "tarh tebliğ tahakkuk ve tahsil arasındaki fark",
+      "vergilendirme süreci",
+      "tarh tebliğ tahakkuk tahsil"
+    ],
+    "refs": [
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24"
+    ],
+    "note": "Vergiyi doğuran olay, miktarın belirlenmesi, bildirim, ödenecek aşamaya gelme ve ödeme farklı kavramlardır. Beyan ve tahakkuku tahsile bağlı vergilerde özel usuller vardır."
+  },
+  {
+    "law": "VUK",
+    "question": "İkmalen, re’sen ve idarece tarh arasındaki fark nedir?",
+    "aliases": [
+      "tarh türleri",
+      "ikmalen resen ve idarece tarh arasındaki fark",
+      "ikmalen resen idarece tarh farkı",
+      "ikmalen resen idarece tarh"
+    ],
+    "refs": [
+      "29",
+      "30",
+      "mükerrer 30"
+    ],
+    "note": "İkmalen tarhta önceki tarh ile saptanabilir matrah farkı; re’sen tarhta kanuni tespit araçlarıyla matrahın belirlenememesi; idarece tarhta ise ilk iki türün dışındaki kanuni şartlar önemlidir."
+  },
+  {
+    "law": "VUK",
+    "question": "Mücbir sebep süreleri nasıl etkiler?",
+    "aliases": [
+      "mücbir sebep süreleri nasıl etkiler",
+      "mücbir sebep ve süreler",
+      "mücbir sebebin sürelere etkisi"
+    ],
+    "refs": [
+      "13",
+      "15"
+    ],
+    "note": "Mücbir sebep halinin varlığı, başlangıç ve bitişi, kapsama giren ödevler ve ispat veya ilan şartları ayrı ayrı kontrol edilir. Somut olayda otomatik süre hesabı yapılmaz."
+  },
+  {
+    "law": "VUK",
+    "question": "Hesap hatası ile vergilendirme hatası arasındaki fark nedir?",
+    "aliases": [
+      "hesap hatası ile vergilendirme hatası arasındaki fark",
+      "hesap hatası vergilendirme hatası farkı",
+      "vergi hatası türleri"
+    ],
+    "refs": [
+      "116",
+      "117",
+      "118"
+    ],
+    "note": "Hesap hatası ve vergilendirme hatası ayrı gruplardır. Hukuki yorum uyuşmazlığı her durumda düzeltilebilir vergi hatası sayılmaz."
+  },
+  {
+    "law": "VUK",
+    "question": "Vergi hatalarında düzeltme ve şikâyet yolu nedir?",
+    "aliases": [
+      "düzeltme ve şikayet yolu",
+      "vergi hatalarında düzeltme ve şikayet yolu",
+      "vergi hatası düzeltme şikayet"
+    ],
+    "refs": [
+      "116",
+      "120",
+      "121",
+      "122",
+      "123",
+      "124",
+      "126"
+    ],
+    "note": "Düzeltmenin konusu ve başvuru süreleri ayrı değerlendirilir. Şikâyet yolunun koşulları ile dava süresi somut olay ve ilgili yargılama hükümleri üzerinden kontrol edilmelidir."
+  },
+  {
+    "law": "GVK",
+    "question": "Gelirin yedi unsuru nelerdir?",
+    "aliases": [
+      "gelirin yedi unsuru",
+      "gelirin 7 unsuru",
+      "gelir unsurları",
+      "gelirin unsurları"
+    ],
+    "refs": [
+      "1",
+      "2"
+    ],
+    "note": "Gelir unsurlarının ayrımı, kazanç veya iradın hangi hükümlere göre vergilendirileceğini belirlemek açısından önemlidir."
+  },
+  {
+    "law": "6183",
+    "question": "Ödeme emrine karşı başvuru nedenleri nelerdir?",
+    "aliases": [
+      "ödeme emrine karşı başvuru nedenleri",
+      "ödeme emrine itiraz nedenleri",
+      "ödeme emrine itiraz sebepleri"
+    ],
+    "refs": [
+      "55",
+      "58"
+    ],
+    "note": "Ödeme emrine ilişkin kanuni itiraz nedenleri borcun bulunmaması, kısmen ödenmesi ve zamanaşımıdır. Somut davada süre, tebliğ ve görevli mahkeme ayrıca doğrulanmalıdır."
+  }
+]
